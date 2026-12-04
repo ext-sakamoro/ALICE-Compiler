@@ -644,14 +644,7 @@ step "security-audit.yml / audit: Run cargo audit"
   gh_step security-audit.yml.audit
 (
   export CARGO_TERM_COLOR="always" CARGO_NET_RETRY="5" CARGO_HTTP_MULTIPLEXING="false"
-  cargo audit --deny yanked \
-    --ignore RUSTSEC-2025-0141 \
-    --ignore RUSTSEC-2024-0436 \
-    --ignore RUSTSEC-2026-0192 \
-    --ignore RUSTSEC-2024-0384 \
-    --ignore RUSTSEC-2024-0388 \
-    --ignore RUSTSEC-2024-0370 \
-    --ignore RUSTSEC-2024-0320
+  cargo audit --deny yanked
 )
 )
 
